@@ -1,4 +1,4 @@
-var c_lTabs=48;
+var c_lTabs=51;
 var c_rgszSh=new Array(c_lTabs);
 c_rgszSh[0]="目录";
 c_rgszSh[1]="安迪";
@@ -48,6 +48,9 @@ c_rgszSh[44]="特瑞（里";
 c_rgszSh[45]="零";
 c_rgszSh[46]="克隆零";
 c_rgszSh[47]="东丈";
+c_rgszSh[48]="肯";
+c_rgszSh[49]="King";
+c_rgszSh[50]="BOSS草薙";
 var g_iShCur=28;
 var g_rglTabX=new Array(c_lTabs+1);
 var g_clrs=new Array(8);
