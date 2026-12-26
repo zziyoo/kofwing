@@ -1,4 +1,4 @@
-var c_lTabs=47;
+var c_lTabs=48;
 var c_rgszSh=new Array(c_lTabs);
 c_rgszSh[0]="目录";
 c_rgszSh[1]="安迪";
@@ -47,6 +47,7 @@ c_rgszSh[43]="特瑞（表";
 c_rgszSh[44]="特瑞（里";
 c_rgszSh[45]="零";
 c_rgszSh[46]="克隆零";
+c_rgszSh[47]="东丈";
 var g_iShCur=28;
 var g_rglTabX=new Array(c_lTabs+1);
 var g_clrs=new Array(8);
