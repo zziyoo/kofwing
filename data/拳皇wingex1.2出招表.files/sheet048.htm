@@ -6,10 +6,24 @@
   <link id="Main-File" rel="Main-File" href="../skillTable.html">
   <link rel="File-List" href="filelist.xml">
   <link rel="Stylesheet" href="stylesheet.css">
-  <title>东丈</title>
+  <title>东丈（表 / 里）</title>
   <script>
    if (window.name=="frSheet" && typeof parent.fnUpdateTabs=="function") parent.fnUpdateTabs(47);
+   function showJoe(inside) {
+    document.getElementById("joe97").style.display=inside ? "none" : "";
+    document.getElementById("joe02").style.display=inside ? "" : "none";
+    document.getElementById("tab97").setAttribute("aria-pressed",inside ? "false" : "true");
+    document.getElementById("tab02").setAttribute("aria-pressed",inside ? "true" : "false");
+   }
   </script>
+  <style>
+   .joe-switch {padding:5px 0 7px;text-align:left;vertical-align:middle;white-space:normal}
+   .joe-switch button {padding:4px 14px;border:1px solid #648bac;background:#edf5fc;color:#173957;font:700 15px "Microsoft YaHei",sans-serif;cursor:pointer}
+   .joe-switch button:hover {background:#d2e7fa}
+   .joe-switch button[aria-pressed="true"] {background:#265d8b;color:white;border-color:#265d8b}
+   .joe-switch span {padding-left:12px;font-size:14px;color:#30485c}
+   .xl79,.xl80 {white-space:normal}
+  </style>
  </head>
  <body link="blue" vlink="purple" class="xl67">
   <table width="1153" border="0" cellpadding="0" cellspacing="0" style="border-collapse:collapse;table-layout:fixed;">
@@ -20,8 +34,18 @@
    <col width="454" class="xl67"/>
    <col width="25" class="xl67"/>
    <col width="55" class="xl67"/>
+   <thead>
+   <tr height="37">
+    <td class="xl67 joe-switch" colspan="5"><a name="RANGE!A1" id="RANGE!A1"></a><span id="joeTabs" style="display:none;padding-left:0" role="group" aria-label="东丈出招表">
+     <button type="button" id="tab97" aria-controls="joe97" aria-pressed="true" onclick="showJoe(false)">表东丈 · 97</button>
+     <button type="button" id="tab02" aria-controls="joe02" aria-pressed="false" onclick="showJoe(true)">里东丈 · 02 混合版</button></span>
+     <span>选人时直接确认选表版。按住切换键再确认选里版（默认 1P 为 O，2P 为小键盘 6）。</span></td>
+    <td class="xl67" colspan="2"></td>
+   </tr>
+   </thead>
+   <tbody id="joe97">
    <tr height="19" class="xl65" style="height:14.25pt;">
-    <td class="xl68" x:str><a name="RANGE!A1">东丈</a></td>
+    <td class="xl68" x:str>表东丈（97）</td>
     <td class="xl69" x:str>招式名</td>
     <td class="xl69" x:str>标准</td>
     <td class="xl69" x:str>简易</td>
@@ -149,7 +173,224 @@
     <td class="xl67"></td>
     <td class="xl88" x:str><a href="sheet001.htm#RANGE!A1" onclick="if(self===top){location.href='../skillTable.html';return false}">返回</a></td>
    </tr>
-   <tr height="23" style="height:17.25pt;"><td class="xl67" colspan="5" style="text-align:left;" x:str>感谢原作者 <a href="http://juanxocmugen.blogspot.com/" target="_blank" rel="noopener noreferrer">Juanxoc</a> 制作并开放修改使用《Char Joe KOF 97》。</td><td class="xl67" colspan="2"></td></tr>
+   </tbody>
+   <tbody id="joe02">
+   <tr height="19" class="xl65" style="height:14.25pt;">
+    <td class="xl68" x:str>里东丈（02）</td>
+    <td class="xl69" x:str>招式名</td>
+    <td class="xl69" x:str>标准</td>
+    <td class="xl69" x:str>简易</td>
+    <td class="xl70" x:str>备注</td>
+    <td class="xl65" x:str></td>
+    <td class="xl65" x:str></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl71" height="46" rowspan="2" style="border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;" x:str>普通投</td>
+    <td class="xl79" x:str>膝地狱</td>
+    <td class="xl79" x:str>近敌时 按住→/←+C</td>
+    <td class="xl79" x:str>近敌时 长按→+C</td>
+    <td class="xl80" x:str>连续膝击后击飞</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>换边膝击</td>
+    <td class="xl79" x:str>近敌时 按住→/←+D</td>
+    <td class="xl79" x:str>近敌时 长按→+D</td>
+    <td class="xl80" x:str>与对手交换位置</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl75"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl77"></td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl71" height="115" rowspan="5" style="border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;" x:str>特殊技</td>
+    <td class="xl79" x:str>低踢</td>
+    <td class="xl79" x:str>按住→+B</td>
+    <td class="xl79" x:str>长按→+B</td>
+    <td class="xl80"></td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>滑铲</td>
+    <td class="xl79" x:str>按住↘+B</td>
+    <td class="xl79" x:str>按住↘+B</td>
+    <td class="xl80" x:str>同时按住↓和→</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>上勾拳</td>
+    <td class="xl79" x:str>近C 时 C</td>
+    <td class="xl79" x:str>近C 时 C</td>
+    <td class="xl80" x:str>近重拳命中后追加</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>回旋踢</td>
+    <td class="xl79" x:str>近D 时 D</td>
+    <td class="xl79" x:str>近D 时 D</td>
+    <td class="xl80" x:str>近重脚命中后追加</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>冲刺拳、冲刺踢</td>
+    <td class="xl79" x:str>前跑中 A/C、B/D</td>
+    <td class="xl79" x:str>前跑中 A/C、B/D</td>
+    <td class="xl80" x:str>简易按拳稍等约0.3秒，过早会出旋风拳。按脚可直接派生</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl75"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl77"></td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl71" height="207" rowspan="9" style="border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;" x:str>必杀技</td>
+    <td class="xl79" x:str>旋风拳</td>
+    <td class="xl79" x:str>←↓→+A/C</td>
+    <td class="xl79" x:str>→+A/C</td>
+    <td class="xl80" x:str>分轻重，也可用↓→+A/C。简易近身→+C优先投技</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>电光踢</td>
+    <td class="xl79" x:str>←↓→+B/D</td>
+    <td class="xl79" x:str>←→+B/D</td>
+    <td class="xl80" x:str>分轻重</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>虎破脚</td>
+    <td class="xl79" x:str>→↓→+B/D</td>
+    <td class="xl79" x:str>↓→+B/D</td>
+    <td class="xl80" x:str>分轻重。简易轻版按B前松开↓</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>黄金之踵</td>
+    <td class="xl79" x:str>↓←+B/D</td>
+    <td class="xl79" x:str>←+B/D</td>
+    <td class="xl80" x:str>分轻重</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>爆裂拳</td>
+    <td class="xl79" x:str>A/C 连按3次</td>
+    <td class="xl79" x:str>按住↓连按A或连按C</td>
+    <td class="xl80" x:str>14帧内按3次，站立C命中也算，空中C和蹲C不计</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>爆裂拳·下砸</td>
+    <td class="xl79" x:str>爆裂拳 时 ↓→+A</td>
+    <td class="xl79" x:str>爆裂拳 时 →+A</td>
+    <td class="xl80" x:str>第8帧起可接</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>爆裂拳·高踢</td>
+    <td class="xl79" x:str>爆裂拳 时 ↓→+C</td>
+    <td class="xl79" x:str>爆裂拳 时 →+C</td>
+    <td class="xl80" x:str>第8帧起可接</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>冲刺电光踢</td>
+    <td class="xl79" x:str>←↓→+B/D</td>
+    <td class="xl79" x:str>←→+B/D</td>
+    <td class="xl80" x:str>冲刺攻击或急停时输入</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>冲刺虎破脚</td>
+    <td class="xl79" x:str>→↓→+B/D</td>
+    <td class="xl79" x:str>↓→+B/D</td>
+    <td class="xl80" x:str>冲刺攻击或急停时输入</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl75"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl77"></td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl71" height="92" rowspan="4" style="border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;" x:str>追击技</td>
+    <td class="xl79" x:str>怒气连击</td>
+    <td class="xl79" x:str>按住↓+CD</td>
+    <td class="xl79" x:str>按住↓+CD</td>
+    <td class="xl80" x:str>命中后可派生地面追击或空中追击</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>快速取消</td>
+    <td class="xl79" x:str>命中时按住↓+CD</td>
+    <td class="xl79" x:str>命中时按住↓+CD</td>
+    <td class="xl80" x:str>消耗一格气，只限可取消的招式</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>地面追击</td>
+    <td class="xl79" x:str>B、A、B、C、C</td>
+    <td class="xl79" x:str>B、A、B、C、C</td>
+    <td class="xl80" x:str>追击冲刺第11至25帧按B，之后每次命中再按下一键</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>空中追击</td>
+    <td class="xl79" x:str>↑、B、A、C、D、D</td>
+    <td class="xl79" x:str>↑、B、A、C、D、D</td>
+    <td class="xl80" x:str>追击冲刺第3至10帧按↑，起跳段第11至25帧按B</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl75"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl76"></td>
+    <td class="xl77"></td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl71" height="69" rowspan="3" style="border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;" x:str>超必杀技</td>
+    <td class="xl79" x:str>死亡龙卷风</td>
+    <td class="xl79" x:str>↓→↓→+A/C</td>
+    <td class="xl79" x:str>A</td>
+    <td class="xl80" x:str>原地，一格气，爆力时自动升级</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>死亡龙卷风</td>
+    <td class="xl79" x:str>↓→↓→+B/D</td>
+    <td class="xl79" x:str>B</td>
+    <td class="xl80" x:str>前进，一格气，爆力时自动升级</td>
+    <td class="xl67" colspan="2" style="mso-ignore:colspan;"></td>
+   </tr>
+   <tr height="23" style="height:17.25pt;">
+    <td class="xl79" x:str>爆裂飓风猛虎踢</td>
+    <td class="xl79" x:str>↓→↓←+A/C</td>
+    <td class="xl79" x:str>↓←+A/C</td>
+    <td class="xl80" x:str>一格气，爆力时自动升级</td>
+    <td class="xl67"></td>
+    <td class="xl88" x:str><a href="sheet001.htm#RANGE!A1" onclick="if(self===top){location.href='../skillTable.html';return false}">返回</a></td>
+   </tr>
+   </tbody>
+   <tfoot>
+   <tr height="23" style="height:17.25pt;"><td class="xl67" colspan="5" style="text-align:left;" x:str>感谢原作者 <a href="http://juanxocmugen.blogspot.com/" target="_blank" rel="noopener noreferrer">Juanxoc</a> 制作并开放修改使用《Char Joe KOF 97》。里版（KOF × ROTD 混合版）感谢原作者 RYO 2005 和 AI 作者誠治（seizi_AI）。</td><td class="xl67" colspan="2"></td></tr>
+   </tfoot>
   </table>
+  <script>
+   showJoe(false);
+   document.getElementById("joeTabs").style.display="";
+  </script>
  </body>
 </html>
